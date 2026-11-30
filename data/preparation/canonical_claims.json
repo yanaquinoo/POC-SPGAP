@@ -1,0 +1,75 @@
+[
+  {
+    "canonical_claim_id": 282,
+    "original_claim_text": "Abolish nuclear weapons",
+    "standardized_claim_text": "Nuclear weapons should be abolished.",
+    "source": "idebate",
+    "split": "train",
+    "topic_labels": [
+      "world_international",
+      "politics",
+      "philosophy"
+    ]
+  },
+  {
+    "canonical_claim_id": 948,
+    "original_claim_text": "social networking sites should be banned at the workplaces",
+    "standardized_claim_text": "Social-networking sites should be prohibited in workplaces.",
+    "source": "debatewise",
+    "split": "dev",
+    "topic_labels": [
+      "society"
+    ]
+  },
+  {
+    "canonical_claim_id": 47,
+    "original_claim_text": "Performing tests on animals must be banned",
+    "standardized_claim_text": "Animal testing should be prohibited.",
+    "source": "idebate",
+    "split": "dev",
+    "topic_labels": [
+      "science_and_technology"
+    ]
+  },
+  {
+    "canonical_claim_id": 565,
+    "original_claim_text": "Abortion should be legal",
+    "standardized_claim_text": "Abortion should be legal.",
+    "source": "procon",
+    "split": "train",
+    "topic_labels": [
+      "politics",
+      "law",
+      "culture",
+      "health_and_medicine",
+      "human_rights"
+    ]
+  },
+  {
+    "canonical_claim_id": 568,
+    "original_claim_text": "Gay marriage should be legal",
+    "standardized_claim_text": "Same-sex marriage should be legal.",
+    "source": "procon",
+    "split": "train",
+    "topic_labels": [
+      "law",
+      "society",
+      "human_rights",
+      "gender"
+    ]
+  },
+  {
+    "canonical_claim_id": 689,
+    "original_claim_text": "The world should go vegan",
+    "standardized_claim_text": "The world should go vegan.",
+    "source": "debatewise",
+    "split": "train",
+    "topic_labels": [
+      "world_international",
+      "environment",
+      "culture",
+      "health_and_medicine",
+      "ethics"
+    ]
+  }
+]

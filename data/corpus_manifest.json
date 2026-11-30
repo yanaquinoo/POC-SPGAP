@@ -1,0 +1,50 @@
+{
+  "claim_count": 6,
+  "claim_form_claim_counts": {
+    "permissive": 3,
+    "restrictive": 3
+  },
+  "claim_relation_counts": {
+    "282": 32,
+    "47": 32,
+    "565": 32,
+    "568": 32,
+    "689": 32,
+    "948": 32
+  },
+  "claim_stance_relation_counts": {
+    "282:oppose": 16,
+    "282:support": 16,
+    "47:oppose": 16,
+    "47:support": 16,
+    "565:oppose": 16,
+    "565:support": 16,
+    "568:oppose": 16,
+    "568:support": 16,
+    "689:oppose": 16,
+    "689:support": 16,
+    "948:oppose": 16,
+    "948:support": 16
+  },
+  "corpus_hash": "0d6e70d5eba63cf8ad21d12c9953eb16e2e56503b7bde837b56e75a93da2b4c8",
+  "corpus_shuffle_seed": 20260701,
+  "corpus_unit": "one exact-text-unique shared PERSPECTRUM document",
+  "document_count": 187,
+  "duplicate_normalized_text_count": 0,
+  "opaque_id_rule": "deterministically shuffle finalized shared documents, then assign DOC_ plus a zero-padded four-digit sequence",
+  "opaque_ids_assigned_after_shuffle": true,
+  "private_mapping_hash": "189ee19a6bdc344e9541a0d2227a87e6a1e8a7ba59c1bd9e0eae2c45b7115745",
+  "private_mapping_path": "data/document_metadata.jsonl",
+  "private_relation_unit": "one selected claim-evidence relation",
+  "public_corpus_path": "data/corpus.jsonl",
+  "selected_relation_count": 192,
+  "source_canonical_claims": "data/preparation/canonical_claims.json",
+  "source_canonical_claims_hash": "bd6c4543ea434de692225534e671d09e6916396b539bc4ed07f361832c907e61",
+  "source_processing_manifest": "data/preparation/processing_manifest.json",
+  "source_processing_manifest_hash": "692a1dfcda9513735a5db1318b4f57ea1b7311b6902a9a688e93ec364c4dd4ef",
+  "source_selected_evidence": "data/preparation/selected_evidence.jsonl",
+  "source_selected_evidence_hash": "244a63bce83097129295174096ee0c1b77fadfcf34cd2e81a32f7d08cc94daf4",
+  "source_shared_corpus": "data/preparation/shared_corpus.jsonl",
+  "source_shared_corpus_hash": "7b5cf93732604cdc5f461377420881ad4b3c08eb99084e0e3602bc90d7d82496",
+  "unique_normalized_text_count": 187
+}

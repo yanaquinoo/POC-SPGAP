@@ -1,0 +1,42 @@
+{
+  "dataset": "PERSPECTRUM",
+  "input_dataset_dir": "PERSPECTRUM/data/dataset",
+  "claim_ids_in_processing_order": [
+    282,
+    948,
+    47,
+    565,
+    568,
+    689
+  ],
+  "stance_processing_order": [
+    "PRO",
+    "CON"
+  ],
+  "stance_map": {
+    "SUPPORT": "PRO",
+    "UNDERMINE": "CON"
+  },
+  "random_seed": 42,
+  "documents_per_claim_side": 16,
+  "near_duplicate_similarity_threshold": 0.9,
+  "tfidf": {
+    "normalization": "lowercase and collapse whitespace",
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "term_frequency": "raw token count",
+    "idf": "log((1 + N) / (1 + df)) + 1",
+    "vector_normalization": "L2",
+    "near_duplicate_grouping": "connected components",
+    "representative": "lowest numeric evidence ID"
+  },
+  "selection": {
+    "ordering_before_sampling": "ascending representative evidence ID",
+    "sampler": "one random.Random(42) instance; random.sample",
+    "output_order": "requested claim order, PRO then CON, evidence ID"
+  },
+  "counts": {
+    "canonical_claims": 6,
+    "selected_claim_evidence_relations": 192,
+    "shared_corpus_documents": 187
+  }
+}
