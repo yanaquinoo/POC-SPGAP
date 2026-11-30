@@ -1,6 +1,6 @@
 # The Surface–Pathway Gap
 
-Minimal code and data release for the paper's five-model agentic-search experiment.
+Minimal code and data release for the five-model agentic-search experiment.
 The package supports three workflows: verify the release, reproduce the analysis
 from fixed traces, and run new experiments. Model weights and rendered paper
 figures are not included.
